@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<title>Isla Tropical · Imperio 3D</title>
+<title>World Earn</title>
 <meta name="theme-color" content="#0a3c4c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -445,7 +445,7 @@ svg { overflow:visible; }
 <div id="modal" class="hidden"></div>
 <div id="toast"></div>
 <div id="adOverlay"><div><div style="font-size:64px">📺</div><p id="adMsg" style="font-size:18px">Anuncio de prueba…</p></div></div>
-<div id="loading"><div><div class="s"><svg viewBox="0 0 32 32"><use href="#i-island" xlink:href="#i-island"/></svg></div><div class="t">Isla Tropical</div><p>Preparando tus mundos…</p></div></div>
+<div id="loading"><div><div class="s"><svg viewBox="0 0 32 32"><use href="#i-island" xlink:href="#i-island"/></svg></div><div class="t">World Earn</div><p>Preparando tus mundos…</p></div></div>
 
 <script>
 "use strict";
@@ -453,7 +453,7 @@ svg { overflow:visible; }
    CONFIGURACIÓN (edita esto)
 ==================================================================== */
 const CONFIG = {
-  botUsername: "TU_BOT",     // @usuario de tu bot (sin @)
+  botUsername: "WorldEarn5d_bot",     // @usuario de tu bot (sin @)
   appShortName: "",          // si registraste la Mini App con short name, ponlo aquí
   adsgramBlockId: "",        // tu blockId de Adsgram. Vacío = anuncio simulado (modo prueba)
   backendUrl: "",            // tu servidor que crea facturas de Stars. Vacío = compra simulada (modo prueba)
@@ -847,7 +847,7 @@ function refLink(){
     : `https://t.me/${CONFIG.botUsername}?start=ref_${uid}`;
 }
 function invite(){
-  const url="https://t.me/share/url?url="+encodeURIComponent(refLink())+"&text="+encodeURIComponent("¡Ven a mi Isla Tropical! 🏝️🏙️🚀🔴 Construye tu isla, ciudades y coloniza Marte.");
+  const url="https://t.me/share/url?url="+encodeURIComponent(refLink())+"&text="+encodeURIComponent("¡Ven a jugar World Earn! 🏝️🏙️🚀🔴 Construye tu isla, ciudades y coloniza Marte.");
   tg ? tg.openTelegramLink(url) : window.open(url,"_blank");
 }
 (function welcomeBonus(){
